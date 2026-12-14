@@ -45,7 +45,7 @@ def count_paragraphs(text):
 
 def count_sentences(text):
     sentences = re.split(r"[.!?]+[\"'”’)]*(?:\s+|$)", text.strip())
-    return len([s for s in sentences if s.strip()])
+    return max(1, len([s for s in sentences if s.strip()]))
 
 
 if __name__ == "__main__":
